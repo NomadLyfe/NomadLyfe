@@ -1,7 +1,7 @@
 # Hola!
 
 <picture>
-  <img title="skills" alt="skills" src="https://skillicons.dev/icons?theme=dark&i=typescript,react,nextjs,python,flask,django,rust,php,java,lua,bash,docker" />
+  <img title="skills" alt="skills" src="https://skillicons.dev/icons?theme=dark&i=typescript,python,rust,docker,php,c,cpp,java,lua,bash" />
 </picture>
 
 ### Software Engineer & former Naval Nuclear Officer
